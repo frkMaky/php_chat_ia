@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+h1 {
+    margin-top: 50px;
+    padding-top: 50px;
+    text-align: center;
+    font-size: 24px;
+}
+form {
+    margin: 0 auto;
+    margin-top: 30px;
+    max-width: 60%;
+    border: 1px solid black;
+    border-radius: 10px 10px 0 0;
+    border-bottom: none;
+    box-shadow: 0 0 1;
+    padding: 10px 20px;
+}
+input {
+    border: none;
+    display:block;
+    margin-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+input[type="text"] {
+    width: 90%;
+    margin: 20px auto;
+    padding: 5px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+input[type="submit"] {
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #0d3418;
+    color: #fafafa;
+    margin: 20px auto;
+    width: 90%;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+input[type="submit"]:hover{
+    background-color: #20833c;
+}
+.respuestas{
+    margin: 0 auto;
+    padding: 20px 30px;
+    border: 1px solid black;
+    max-width: 60%;
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+}
+.pregunta{
+    font-weight: normal;
+    font-size: 20px;
+    margin: 0 auto;
+    max-width: 90%;
+    background-color: #bab5b5;
+    padding:5px;
+    margin-bottom: 5px;
+}
+
+.respuesta{
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0 auto;
+    max-width: 90%;
+    background-color: #fff;
+    padding:5px;
+    margin-bottom: 5px;
+}
